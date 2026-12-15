@@ -2,6 +2,10 @@ Dec.15.2026-Mangsir.29.2083
 Syanbgo.Milan 
 9-5
 
+DMG
+
+(75M-1)
+
 21299178-Managed
 7154518-Managed
 20758868-Wire,200M
